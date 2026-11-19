@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07101f"><title>Lisbon Weather — Ten Fixes</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="app">
+  <header class="topbar"><div class="brand"><span class="brand-mark">◒</span> WEATHER / INTERFACE</div><span>UI REFINEMENT STUDY</span></header>
+  <section class="intro"><div class="eyebrow">SAME DATA · TEN FIXES</div><h1>Ugly → beautiful<br><em>in 10 fixes.</em></h1><p>A weather dashboard redesign. Same Lisbon forecast, clearer hierarchy, better rhythm and useful visual encoding.</p></section>
+
+  <section class="workspace">
+    <div class="control-column">
+      <div class="panel-label">BEFORE / AFTER</div>
+      <div class="switch-row"><button class="switch active" data-mode="after">AFTER</button><button class="switch" data-mode="before">BEFORE</button></div>
+      <div class="fix-list">
+        <div class="panel-label">10 DESIGN FIXES</div>
+        <button class="fix active" data-fix="1"><b>01</b><span><strong>Make it huge</strong><small>Temperature · 76px</small></span><i>✓</i></button>
+        <button class="fix" data-fix="2"><b>02</b><span><strong>One left edge</strong><small>Consistent alignment</small></span><i>✓</i></button>
+        <button class="fix" data-fix="3"><b>03</b><span><strong>A spacing rhythm</strong><small>4 · 12 · 8px only</small></span><i>✓</i></button>
+        <button class="fix" data-fix="4"><b>04</b><span><strong>One text style</strong><small>Consistent labels</small></span><i>✓</i></button>
+        <button class="fix" data-fix="5"><b>05</b><span><strong>One accent</strong><small>4 colours → 1</small></span><i>✓</i></button>
+        <button class="fix" data-fix="6"><b>06</b><span><strong>Readable grey</strong><small>4.9:1 → 6.7:1</small></span><i>✓</i></button>
+        <button class="fix" data-fix="7"><b>07</b><span><strong>One icon set</strong><small>One style · one size</small></span><i>✓</i></button>
+        <button class="fix" data-fix="8"><b>08</b><span><strong>Group it</strong><small>Hourly + weekly cards</small></span><i>✓</i></button>
+        <button class="fix" data-fix="9"><b>09</b><span><strong>Show, don't list</strong><small>Text → range bars</small></span><i>✓</i></button>
+        <button class="fix" data-fix="10"><b>10</b><span><strong>Make it alive</strong><small>Flat → live sky</small></span><i>✓</i></button>
+      </div>
+      <div class="progress-note"><span id="fixCounter">01 / 10</span><div class="progress-track"><i id="fixProgress"></i></div><span>DESIGN PASSES</span></div>
+    </div>
+
+    <div class="preview-column">
+      <div class="preview-head"><div><div class="panel-label">LIVE PREVIEW</div><h2>Lisbon <span>·</span> Portugal</h2></div><div class="live-pill"><i></i> LIVE</div></div>
+      <article class="weather-card" id="weatherCard">
+        <div class="weather-top">
+          <div class="location"><span class="location-name">Lisbon</span><small>Portugal · Today, 14:00</small></div>
+          <div class="weather-icon main-icon" aria-label="Partly cloudy"><span class="sun"></span><span class="cloud">☁</span></div>
+        </div>
+        <div class="current">
+          <div class="temperature">24°</div>
+          <div class="condition">Partly cloudy <span>·</span> H: 27° L: 17°</div>
+        </div>
+        <div class="hourly">
+          <div class="forecast-heading"><strong>HOURLY</strong><span>TODAY · 14:00–19:00</span></div>
+          <div class="hour-row"><div><small>14</small><b>24°</b></div><div><small>15</small><b>25°</b></div><div><small>16</small><b>26°</b></div><div><small>17</small><b>25°</b></div><div><small>18</small><b>23°</b></div><div><small>19</small><b>21°</b></div></div>
+        </div>
+        <div class="forecast">
+          <div class="forecast-heading"><strong>WEEKLY</strong><span>4-DAY OUTLOOK</span></div>
+          <div class="day-row"><span class="day">WED</span><span class="mini-icon sun-small">☀</span><span class="range"><i style="--start:20%;--width:55%"></i></span><span class="low">17°</span><b class="high">28°</b></div>
+          <div class="day-row"><span class="day">THU</span><span class="mini-icon partly-small">◒</span><span class="range"><i style="--start:27%;--width:48%"></i></span><span class="low">18°</span><b class="high">26°</b></div>
+          <div class="day-row"><span class="day">FRI</span><span class="mini-icon cloud-small">☂</span><span class="range"><i style="--start:35%;--width:35%"></i></span><span class="low">15°</span><b class="high">21°</b></div>
+          <div class="day-row"><span class="day">SAT</span><span class="mini-icon cloud-small">☁</span><span class="range"><i style="--start:31%;--width:42%"></i></span><span class="low">16°</span><b class="high">24°</b></div>
+        </div>
+        <div class="card-foot"><span>UPDATED JUST NOW</span><span>°C <b>·</b> KM/H</span></div>
+      </article>
+      <div class="preview-caption"><span id="fixCaption">01 — Make the temperature huge.</span><span>24° / LISBON</span></div>
+    </div>
+  </section>
+  <section class="summary"><div class="eyebrow">TEN FIXES · ZERO NEW DATA</div><h2>Same forecast.<br><em>Better experience.</em></h2><p>Hierarchy · Alignment · Spacing · Type · Accent · Contrast · Icons · Grouping · Range bars · Live sky</p></section>
+  <footer><span>WEATHER DASHBOARD / REDESIGN STUDY</span><span>HTML · CSS · JAVASCRIPT</span></footer>
+</main>
+<script src="app.js"></script>
+</body></html>
